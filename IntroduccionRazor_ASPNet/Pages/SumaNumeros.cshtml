@@ -1,0 +1,19 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.SumaNumerosModel
+@{
+}
+
+<h3>Suma de dos numeros</h3>
+
+<form method="POST">
+    <p>Numero 1: <input type="number" asp-for="num1"/></p>
+    <p>Numero 2: <input type="number" asp-for="num2"/></p>
+    <p><input type="submit" value="Calcular" /></p>
+</form>
+
+@if(Model.c != 0)
+{
+    <div>
+        <p><strong>Suma = @Model.c</strong></p>
+    </div>
+}

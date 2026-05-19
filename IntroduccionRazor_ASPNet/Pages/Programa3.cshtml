@@ -1,0 +1,47 @@
+﻿@page
+@model ProgramaModel
+@{
+}
+
+<h2>Expansión Binomial</h2>
+
+<form method="post">
+    <p>
+        Valor de a:
+        <input type="number" asp-for="a" />
+    </p>
+
+    <p>
+        Valor de b:
+        <input type="number" asp-for="b" />
+    </p>
+
+    <p>
+        Valor de x:
+        <input type="number" asp-for="x" />
+    </p>
+
+    <p>
+        Valor de y:
+        <input type="number" asp-for="y" />
+    </p>
+
+    <p>
+        Valor de n:
+        <input type="number" asp-for="n" />
+    </p>
+
+    <button type="submit">Calcular</button>
+</form>
+
+@if (Model.resultados != null)
+{
+    <h3>Desarrollo:</h3>
+
+    @foreach (var item in Model.resultados)
+    {
+        <p>@item</p>
+    }
+
+    <h3>Resultado Final: @Model.total</h3>
+}

@@ -1,0 +1,23 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.Programa2Model
+
+<h3>Cifrado César</h3>
+
+<form method="post">
+
+    <p>
+        Mensaje:
+        <input type="text" asp-for="mensaje" />
+    </p>
+
+    <p>
+        <input type="submit" value="Codificar" />
+    </p>
+
+</form>
+
+@if (Model.mensajeCodificado != "")
+{
+    <p>Mensaje codificado: @Model.mensajeCodificado</p>
+    <p>Mensaje descodificado: @Model.mensajeDescodificado</p>
+}

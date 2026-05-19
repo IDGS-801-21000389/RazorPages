@@ -1,0 +1,70 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.CondicionalesModel
+@{
+}
+
+@{
+    var calificacion = 8;
+}
+
+<h3>Instrucciones condicionales </h3>
+
+<p>Tu calificacion actual es de: @calificacion</p>
+@if(calificacion >= 8)
+{
+    <p>Tu estado es aprobado</p>
+}
+else
+{
+    <p>Tu estado es reprobado</p>
+}
+
+<h3>Condicionales Esle-if</h3>
+
+@{
+    var precio = 25;
+}
+<p>El precio actual del producto es: @precio</p>
+@if(precio >= 30)
+{
+    <p>EL precio es alto</p>
+}
+else if(precio > 20 && precio < 30)
+{
+    <p>El precio es normal</p>
+}
+else
+{
+    <p>El precio es bajo</p>
+}
+
+<h3>Condicionales multiples</h3>
+
+@{
+    var diaSemana = DateTime.Now.DayOfWeek;
+    var dia = diaSemana.ToString();
+    var mensaje = "";
+}
+@switch (dia)
+{
+    case "Monday":
+        mensaje = "Este es el primer de la de la semana";
+        break;
+    case "Tuesday":
+        mensaje = "Este es el segundo dia de la semana";
+        break;
+    case "Wendesday":
+        mensaje = "Este es el primer de la de la semana";
+        break;
+    case "Thursday":
+        mensaje = "Este es el segundo dia de la semana";
+        break;
+    case "Friday":
+        mensaje = "Este es el primer de la de la semana";
+        break;
+    default:
+        mensaje = "Hoy es: " + dia;
+        break;
+}
+
+<p>@mensaje</p>

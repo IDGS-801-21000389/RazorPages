@@ -1,0 +1,44 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.CiclosModel
+@{
+}
+
+<h3>Ejemplos con ciclo while</h3>
+@{
+    var cont = 1;
+    while (cont < 10)
+    {
+        <p>@cont</p>
+        cont += 1;
+    }
+}
+
+<br />
+
+<h3>Ejemplo con ciclo do-while</h3>
+@{
+    cont = 1;
+    do
+    {
+        <p>@cont</p>
+        cont++;
+    }
+    while (cont < 10);
+}
+
+<br />
+<p>Ejemplo ciclo for</p>
+@{
+    @for(var i=10; i < 21; i++)
+    {
+        <p>@i</p>
+    }
+}
+
+<h3>Ejemplo foreach</h3>
+<ul>
+    @foreach(var x in HttpContext.Request.Headers)
+    {
+        <li>@x</li>
+    }
+</ul>

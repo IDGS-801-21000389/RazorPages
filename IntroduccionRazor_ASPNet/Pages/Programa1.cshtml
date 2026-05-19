@@ -1,0 +1,32 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.Programa1Model
+@{
+}
+
+<h3>Calcular Indice de Masa Corporal</h3>
+
+<form method="POST">
+    <p>Ingresa tu peso: <input type="number" step="any" asp-for="p" /></p>
+    <p>Ingresa tu altura: <input type="number" step="any" asp-for="h" /></p>
+    <p><input type="submit" value="Calcular" /></p>
+</form>
+
+@if(Model.imc < 18)
+{
+    <p>Peso Bajo</p>
+}else if(Model.imc >= 18 && Model.imc < 25)
+{
+    <p>Peso Normal</p>
+}else if(Model.imc >= 25 && Model.imc < 27)
+{
+    <p>Sobre Peso</p>
+}else if(Model.imc >= 27 && Model.imc < 30)
+{
+    <p>Obesidad Grado I</p>
+}else if(Model.imc >= 30 && Model.imc < 40)
+{
+    <p>Obesidad Grado II</p>
+}else
+{
+    <p>Obesidad Grado III</p>
+}

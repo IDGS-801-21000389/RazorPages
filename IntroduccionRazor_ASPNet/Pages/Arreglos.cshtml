@@ -1,0 +1,21 @@
+﻿@page
+@model IntroduccionRazor_ASPNet.Pages.ArreglosModel
+@{
+    string[] nombres = { "Ana", "Juan", "Pedro", "Maria" };
+    int i = Array.IndexOf(nombres, "Pedro") + 1;
+    int len = nombres.Length;
+    string nombre = nombres[2 - 1];
+
+}
+<h3>Lista del arreglo</h3>
+
+<ol>
+  @foreach(var n in nombres)
+  {
+     <li>@n</li>
+  }
+</ol>
+
+<p>El numero de personas en nombres es: @len</p>
+<p>La persona en la posicion 2 es: @nombre</p>
+<p>Pedro esta en la posicion: @i</p>

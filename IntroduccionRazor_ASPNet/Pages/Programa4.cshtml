@@ -1,0 +1,30 @@
+﻿@page
+@model Programa4
+@{
+}
+
+<h2>Arreglo de Números Aleatorios</h2>
+
+<form method="post">
+    <button type="submit">Generar Números</button>
+</form>
+
+@if (Model.numeros != null)
+{
+    <h3>Números generados:</h3>
+
+    <p>
+        @foreach (var num in Model.numeros)
+        {
+            @num
+            <span> </span>
+        }
+    </p>
+
+    <h3>Resultados</h3>
+
+    <p><strong>Suma:</strong> @Model.suma</p>
+    <p><strong>Promedio:</strong> @Model.promedio</p>
+    <p><strong>Moda:</strong> @Model.moda</p>
+    <p><strong>Mediana:</strong> @Model.mediana</p>
+}
